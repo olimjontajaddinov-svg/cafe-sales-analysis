@@ -2,6 +2,12 @@
 2023-yil kafe savdo ma'lumotlari (dirty_cafe_sales.csv) auditi, tozalash va Matplotlib vizualizatsiyasi (Pandas, NumPy, Matplotlib).
 # Cafe Sales Analytics — Data Audit, Cleaning & Visualization
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Numeric%20Ops-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualizations-11557C?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)
+
 An end-to-end data analysis portfolio project using **Python**, **Pandas**, **NumPy**, and **Matplotlib** to audit, clean, and visualize a 10,000-row cafe transaction dataset (`dirty_cafe_sales.csv`).
 
 ---
